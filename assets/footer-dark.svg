@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="110" viewBox="0 0 880 110">
+<rect width="880" height="110" rx="12" fill="#21352A"/>
+<path d="M12 0 L 868 0 Q 880 0 880 12 L 880 32 C 600 64, 280 6, 0 36 L 0 12 Q 0 0 12 0 Z" fill="#8DC5A2" opacity="0.22"/>
+<text x="440" y="70" text-anchor="middle" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="500" letter-spacing="0.4" fill="#EAF2EB">Curious by nature. Building by experimentation.</text>
+</svg>
