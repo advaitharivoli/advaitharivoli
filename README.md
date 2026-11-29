@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://advaithlabs.in"><img src="https://img.shields.io/badge/advaithlabs.in-47765A?style=flat-square&logo=googlechrome&logoColor=white" alt="advaithlabs.in"/></a>
   <a href="https://advaithlabs.in"><img src="https://img.shields.io/badge/Bengaluru,_India-C7D6C9?style=flat-square&logo=googlemaps&logoColor=23352B" alt="Bengaluru, India"/></a>
-  <a href="https://advaithlabs.in"><img src="https://img.shields.io/badge/Goal-Scientist_%2F_Astronaut-C7D6C9?style=flat-square&logo=nasa&logoColor=23352B" alt="Goal-Scientist %2F Astronaut"/></a>
+  <a href="https://advaithlabs.in"><img src="https://img.shields.io/badge/Goal:_Scientist_%2F_Astronaut-C7D6C9?style=flat-square&logo=nasa&logoColor=23352B" alt="Goal: Scientist %2F Astronaut"/></a>
 </p>
 
 <br/>
@@ -44,7 +44,7 @@
 <tr>
 <td width="50%" valign="top">
 <sub><b>WEB + IOT · ANTI-BULLYING REGISTRY</b></sub>
-<h3>School Safety Hub</h3>
+<p><b>School Safety Hub</b></p>
 <p>A structured way for students to report bullying and for teachers to follow it up.</p>
 <ul><li>Student and teacher portals</li><li>Escalation up to school leadership</li><li>Experimental ESP32 reporting device</li></ul>
 <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>ESP32</code></p>
@@ -52,7 +52,7 @@
 </td>
 <td width="50%" valign="top">
 <sub><b>COMPUTER VISION + IOT · FLOWGUARDIAN</b></sub>
-<h3>Smart Bus Tracker</h3>
+<p><b>Smart Bus Tracker</b></p>
 <p>A camera and object detection that track where the school buses are parked.</p>
 <ul><li>Bus detection with YOLOv8</li><li>Parking-zone recognition</li><li>Multi-device sync over ESP32</li></ul>
 <p><code>Python</code> <code>OpenCV</code> <code>YOLOv8</code> <code>ONNX</code></p>
@@ -62,7 +62,7 @@
 <tr>
 <td width="50%" valign="top">
 <sub><b>NASA SPACE APPS CHALLENGE 2026</b></sub>
-<h3>Echoes of the Orbit</h3>
+<p><b>Echoes of the Orbit</b></p>
 <p>An interactive museum of the human-made objects left behind on the Moon and Mars.</p>
 <ul><li>Built on NASA archive data</li><li>Separate paths for kids, teens and adults</li><li>Interactive planetary maps</li></ul>
 <p><code>Three.js</code> <code>Ollama</code> <code>NASA data</code></p>
@@ -70,7 +70,7 @@
 </td>
 <td width="50%" valign="top">
 <sub><b>PERSONAL PORTFOLIO</b></sub>
-<h3>Advaith Labs</h3>
+<p><b>Advaith Labs</b></p>
 <p>Where my projects, experiments, research notes and build journal live.</p>
 <ul><li>Projects and experiments</li><li>Research and build journal</li><li>Achievements</li></ul>
 <p><code>Astro</code> <code>Tailwind</code></p>
